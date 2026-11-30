@@ -73,8 +73,24 @@ const MENDORBIT_BLOG_CATEGORIES = [
 // Clean Baseline: Strictly Real Verified Blogs Only
 const DEFAULT_BLOGS_LIST = [
   {
+    id: "blog_3s_and_our_health_society_v_union_of_india_2026_food_packet_warning_labels",
+    title: "3S and Our Health Society v. Union of India (2026): The Supreme Court Order Changing Every Food Packet in India",
+    category: "Law \u0026 BNS",
+    categorySlug: "law",
+    views: 0,
+    author: "Satyam Thakur",
+    date: "30 Nov 2026",
+    readTime: "7 Min Read",
+    description: "Complete breakdown of 3S and Our Health Society v. Union of India (2026 INSC 1275): Supreme Court",
+    posterImageUrl: "https://mendorbit.in/assets/images/logo/logo.png",
+    link: "blogs/law/3s-and-our-health-society-v-union-of-india-2026-food-packet-warning-labels.html",
+    isFeatured: true,
+    active: true,
+    order: 1
+  },
+  {
     id: "blog_clat_2027_admit_card_out_download_link",
-    title: "CLAT 2027 Admit Card Out: Download Link & Guidelines",
+    title: "CLAT 2027 Admit Card Out: Download Link \u0026 Guidelines",
     category: "Exam News",
     categorySlug: "news",
     views: 0,
@@ -86,27 +102,11 @@ const DEFAULT_BLOGS_LIST = [
     link: "blogs/news/clat-2027-admit-card-out-download-link.html",
     isFeatured: true,
     active: true,
-    order: 1
-  },
-  {
-    id: "blog_fundamental_rights_articles_12_to_35",
-    title: "Fundamental Rights (Articles 12 to 35): Easy Explanation, Notes & Cases",
-    category: "Law & BNS",
-    categorySlug: "law",
-    views: 0,
-    author: "Chandana Shree",
-    date: "22 Nov 2026",
-    readTime: "10 Min Read",
-    description: "Learn Part III of the Indian Constitution (Articles 12 to 35) in simple language. Complete notes on Right to Equality, Freedom, Article 21, 5 Writs, and key Supreme Court cases by Chandana Shree.",
-    posterImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrBD_4LmKokeMkXhcgbdivUqQdXaasmURPPcO6KgYddQE2nXcHa6HrwIh7r1CU1Rkz_BuwwhUB1Tyt2yWQFc0db6BFJOTwsKORkt_6S7SQYwptnNR2yanrj-tJtxF-wGboXOULvSXMRCnHTSF-ggAL60vGH3f5_tm1T1CPHgMzSICkwp_Wr9RMDz7X54AR/w597-h334/Gemini_Generated_Image_iy0u6oiy0u6oiy0u%20(1).png",
-    link: "blogs/law/fundamental-rights-articles-12-to-35.html",
-    isFeatured: true,
-    active: true,
     order: 2
   },
   {
     id: "blog_ailet_2027_admit_card_out_download_link",
-    title: "AILET 2027 Admit Card Out: Direct Download Link, Steps & Exam Guidelines",
+    title: "AILET 2027 Admit Card Out: Direct Download Link, Steps \u0026 Exam Guidelines",
     category: "Exam News",
     categorySlug: "news",
     views: 0,
@@ -121,20 +121,36 @@ const DEFAULT_BLOGS_LIST = [
     order: 3
   },
   {
+    id: "blog_fundamental_rights_articles_12_to_35",
+    title: "Fundamental Rights (Articles 12 to 35): Easy Explanation, Notes \u0026 Cases",
+    category: "Law \u0026 BNS",
+    categorySlug: "law",
+    views: 0,
+    author: "Chandana Shree",
+    date: "22 Nov 2026",
+    readTime: "10 Min Read",
+    description: "Learn Part III of the Indian Constitution (Articles 12 to 35) in simple language. Complete notes on Right to Equality, Freedom, Article 21, 5 Writs, and key Supreme Court cases by Chandana Shree.",
+    posterImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrBD_4LmKokeMkXhcgbdivUqQdXaasmURPPcO6KgYddQE2nXcHa6HrwIh7r1CU1Rkz_BuwwhUB1Tyt2yWQFc0db6BFJOTwsKORkt_6S7SQYwptnNR2yanrj-tJtxF-wGboXOULvSXMRCnHTSF-ggAL60vGH3f5_tm1T1CPHgMzSICkwp_Wr9RMDz7X54AR/w597-h334/Gemini_Generated_Image_iy0u6oiy0u6oiy0u%20(1).png",
+    link: "blogs/law/fundamental-rights-articles-12-to-35.html",
+    isFeatured: false,
+    active: true,
+    order: 4
+  },
+  {
     id: "blog_constitution_day_2026_most_important_articles_amendments_clat_ssc",
-    title: "Constitution Day 2026: 15 Most Repeated Articles & Amendments for CLAT & SSC",
-    category: "Law & BNS",
+    title: "Constitution Day 2026: 15 Most Repeated Articles \u0026 Amendments for CLAT \u0026 SSC",
+    category: "Law \u0026 BNS",
     categorySlug: "law",
     views: 0,
     author: "Satyam Thakur",
     date: "26 Nov 2026",
     readTime: "7 Min Read",
-    description: "Happy Constitution Day 2026 (26 Nov)! Revise the Preamble, 15 most repeated Indian Constitution Articles, and important Amendments for CLAT 2027 & SSC exams in one clear revision guide.",
+    description: "Happy Constitution Day 2026 (26 Nov)! Revise the Preamble, 15 most repeated Indian Constitution Articles, and important Amendments for CLAT 2027 \u0026 SSC exams in one clear revision guide.",
     posterImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTvlUtkaLZ8PXFzO5cBQI3o-jJ56bssEJg7aaJH5vaFBYJ7886LUX__jtqsMYVusyB0QLXOJbFQN2cDdpcdgdi8qPH2PZs8ADEsT438lyuB0wKe4-f-8pK69nr57pZDk3zpbeBIMVLvWN8W_QrNc-2f7Y324miFgVUwVb9HLooqqH43aYQ5Tw3QyCfi3a4/w594-h332/Gemini_Generated_Image_ch6fa0ch6fa0ch6f.png",
     link: "blogs/law/constitution-day-2026-most-important-articles-amendments-clat-ssc.html",
     isFeatured: false,
     active: true,
-    order: 4
+    order: 5
   }
 ];
 
