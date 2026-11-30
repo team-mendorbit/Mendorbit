@@ -162,7 +162,7 @@ const DEFAULT_BLOGS_LIST = [
     date: "30 Nov 2026",
     readTime: "6 Min Read",
     description: "Read A.K. Gopalan v. State of Madras (1950) AIR 1950 SC 27 in simple language. Complete case summary, 6-judge bench verdict, Watertight Compartments rule, Justice Fazl Ali dissent, and Maneka Gandhi (1978) comparison for CLAT & UPSC.",
-    posterImageUrl: "https://mendorbit.in/assets/images/logo/logo.png",
+    posterImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKs3ruOumsRngJdlEMdy4ZiZRtnCPBDKOO_avOfi-uzZmm4nehru-9RB-nUYooAaEiDtFGdll28jI6vcgBIea0NqP5SbSx_fca6HGzbSiM00Vg6wnKjpFqfAcakVRtAyVF9kb9n-1__EdXUZKXXxtDgMOPRUAvMgW1P8yweiJ-zd5sPr47Kjpe8pUHK6KQ/s2752/Gemini_Generated_Image_y2qvtcy2qvtcy2qv.png",
     link: "blogs/law/ak-gopalan-v-state-of-madras-1950-case-summary-article-21-maneka-gandhi.html",
     isFeatured: false,
     active: true,
