@@ -73,22 +73,6 @@ const MENDORBIT_BLOG_CATEGORIES = [
 // Clean Baseline: Strictly Real Verified Blogs Only
 const DEFAULT_BLOGS_LIST = [
   {
-    id: "blog_bihar_board_class_10_english_chapter_wise_marks_weightage",
-    title: "Bihar Board Class 10 English Chapter-Wise Marks: 2022–2026 Trend \u0026 2027 Expected Marks",
-    category: "Prep Strategy",
-    categorySlug: "strategy",
-    views: 0,
-    author: "Shivam Thakur",
-    date: "02 Dec 2026",
-    readTime: "6 Min Read",
-    description: "Bihar Board Class 10 English chapter-wise marks \u0026 weightage (2022-2026 trend \u0026 2027 expected marks). Complete breakdown of Reading, Writing, Grammar, Translation, Prose, Poetry \u0026 Supplementary Reader + free PDF.",
-    posterImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLDjtHFASnVZyBDhObZ94lH-SuKUUisXw_nFG12j3ssHlaZAJ3rTyH9bg8PAFMG6eRm3g_Y6vZXN2osedoTwuIe9SXAPNNDrTFszv9OYoMKYcGQv2k0txtqXoT1JyQwmRqZQwaej_h6cODdWlKLI__UTrDbSGKTrwHl_8N7Wrb63vNfwvwIrizadI0mniM/w643-h360/Gemini_Generated_Image_tfifpatfifpatfif.png",
-    link: "blogs/strategy/bihar-board-class-10-english-chapter-wise-marks-weightage.html",
-    isFeatured: true,
-    active: true,
-    order: 1
-  },
-  {
     id: "blog_shayara_bano_v_union_of_india_2017_triple_talaq_case_summary_article_14_25",
     title: "Shayara Bano v. Union of India (2017) Case Summary: Triple Talaq Judgment, Verdict \u0026 2019 Act",
     category: "Law \u0026 BNS",
@@ -98,8 +82,24 @@ const DEFAULT_BLOGS_LIST = [
     date: "02 Dec 2026",
     readTime: "7 Min Read",
     description: "Read Shayara Bano v. Union of India (2017) AIR 2017 SC 4609 in simple language. Complete Triple Talaq case summary, 3:2 Supreme Court verdict, Articles 14 \u0026 25 test, 2019 Act rules, FAQs \u0026 free downloadable PDF.",
-    posterImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNIda8jn9ROSJ4pN9ieWxak4uNjk1urVZvHOsoh08w8rN6uiLUktZrlVgHPhxgSlmRsirETvTNFO7k1PxNYPMiwa6Nw1W3bgHzv5vcehmmsRdVj0hK4xGt1Zu1VK87JJLpOuiwr-NBJJuBES2RYPROoX4mkvS9ThgGl6OrD-fc-n-JnkU6H9EA8Y2jTa4L/w638-h357/Gemini_Generated_Image_h1wqd2h1wqd2h1wq.png",
+    posterImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLDjtHFASnVZyBDhObZ94lH-SuKUUisXw_nFG12j3ssHlaZAJ3rTyH9bg8PAFMG6eRm3g_Y6vZXN2osedoTwuIe9SXAPNNDrTFszv9OYoMKYcGQv2k0txtqXoT1JyQwmRqZQwaej_h6cODdWlKLI__UTrDbSGKTrwHl_8N7Wrb63vNfwvwIrizadI0mniM/w643-h360/Gemini_Generated_Image_tfifpatfifpatfif.png",
     link: "blogs/law/shayara-bano-v-union-of-india-2017-triple-talaq-case-summary-article-14-25.html",
+    isFeatured: true,
+    active: true,
+    order: 1
+  },
+  {
+    id: "blog_bihar_board_class_10_english_chapter_wise_marks_weightage",
+    title: "Bihar Board Class 10 English Chapter-Wise Marks: 2022–2026 Trend \u0026 2027 Expected Marks",
+    category: "Prep Strategy",
+    categorySlug: "strategy",
+    views: 0,
+    author: "Shivam Thakur",
+    date: "02 Dec 2026",
+    readTime: "6 Min Read",
+    description: "Bihar Board Class 10 English chapter-wise marks \u0026 weightage (2022-2026 trend \u0026 2027 expected marks). Complete breakdown of Reading, Writing, Grammar, Translation, Prose, Poetry \u0026 Supplementary Reader + free PDF.",
+    posterImageUrl: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNIda8jn9ROSJ4pN9ieWxak4uNjk1urVZvHOsoh08w8rN6uiLUktZrlVgHPhxgSlmRsirETvTNFO7k1PxNYPMiwa6Nw1W3bgHzv5vcehmmsRdVj0hK4xGt1Zu1VK87JJLpOuiwr-NBJJuBES2RYPROoX4mkvS9ThgGl6OrD-fc-n-JnkU6H9EA8Y2jTa4L/w638-h357/Gemini_Generated_Image_h1wqd2h1wqd2h1wq.png",
+    link: "blogs/strategy/bihar-board-class-10-english-chapter-wise-marks-weightage.html",
     isFeatured: true,
     active: true,
     order: 2
